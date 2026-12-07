@@ -1,0 +1,11 @@
+numpy
+torch
+transformers==4.44.2
+tqdm
+scikit-learn
+tensorflow
+pandas
+mygene
+joblib
+requests
+matplotlib
